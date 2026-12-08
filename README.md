@@ -6,7 +6,7 @@ Windows gaming optimizer: FPS before and after, safe tweaks that undo with one c
 
 ## التحميل / Download
 
-[LagCatchr-1.8.1.zip](LagCatchr-1.8.1.zip) → **Download raw**، فك الضغط، وافتح `LagCatchr.exe`.
+[LagCatchr-1.9.0.zip](LagCatchr-1.9.0.zip) → **Download raw**، فك الضغط، وافتح `LagCatchr.exe`.
 
 - Windows 10 أو 11، 64 بت.
 - البرنامج لسه مش موقّع رقميًا، فممكن ويندوز يقول "Windows protected your PC". لو نزلته من هنا: More info ثم Run anyway. متقفلش حماية جهازك.
